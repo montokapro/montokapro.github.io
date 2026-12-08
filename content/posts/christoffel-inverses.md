@@ -36,6 +36,19 @@ $$
 \end{array}
 $$
 
+Under this extension of inverses, we sometimes get a determinant of $-1$ instead of $1$. If we instead prefer to keep the determinant positive, we instead get the following table, with a consistent ordering of $a$s and $b$s.
+
+$$
+\begin{array}{c|c|c}
+\textbf{Coprime Pair } (u,v) & \textbf{Slope} & \textbf{Christoffel Word} \\
+\hline
+(5, 3) & 3/5 & aabaabab \\
+(-5, 3) & -3/5 & \bar{a}\bar{a}b\bar{a}\bar{a}b\bar{a}b \\
+(5, -3) & -3/5 & aa\bar{b}aa\bar{b}a\bar{b} \\
+(-5, -3) & 3/5 & \bar{a}\bar{a}\bar{b}\bar{a}\bar{a}\bar{b}\bar{a}\bar{b} \\
+\end{array}
+$$
+
 ## Properties
 
 When we extend Christoffel words with integer coprimes $u$ and $v$, we still preserve the property where a word for $(u, v)$ has length $\vert{}u\vert{} + \vert{}v\vert{}$. However, we extend our allowed two by two matrices from $SL_2(\mathbb{Z})$ to $GL_2(\mathbb{Z})$, such that the determinant can be negative.

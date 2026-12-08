@@ -45,14 +45,18 @@ How might one use the new axis on which moves can be played?
 
 The most obvious extension is to add a new player. These games can be hard to evaluate advantage, because players may choose to form coalitions or even be forced into king-making scenarios. 
 
-### 3 players, two players are on a team.
+### 3 players, two players are on a team
 
 We can remove the ambiguity of coalitions by fixing the coalitions at the start of the game. A coalition loses as soon as one of its players loses.
 
-### 2 players, one player can choose to place either color on their turn.
+### 2 players, one player may play on the new axis
 
 We can also play this game with only two players, and give one player the option of placing one of two colors on their turn. This a pretty large advantage for that player, but a disfavorable starting board can compensate for this.
 
-### 2 players, both may play on the new axis.
+### 2 players, both may play on the new axis
 
 A less biased two player variant would be to allow both the blue and red players place green tiles on their turn in lieu of a blue or red tile respectively. Green tiles would act like the green branches of Hackenbush in that they are impartial, but note how above we were able to construct board states like "first player wins" even without the addition of green pieces.
+
+## Resources
+
+After writing this post, I discovered this wonderful [video explanation](https://www.youtube.com/watch?v=eKBcIrqL8SU) on Domineering by *Mostly Mental*. I was having quite a bit of trouble internalizing the concept of temperature and they cover it excellently here. I may even understand it enough to write about it in the future.
