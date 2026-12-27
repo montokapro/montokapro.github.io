@@ -36,8 +36,8 @@ theme = 'PaperMod'
   weight = 10
 
 [[menu.main]]
-  name = 'Stern-Brocot'
-  url = 'https://montokapro.github.io/stern-brocot-js'
+  name = 'Projects'
+  url = '/projects/'
   weight = 10
 
 [params.homeInfoParams]

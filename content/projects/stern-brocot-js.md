@@ -1,11 +1,11 @@
 ---
-title: "A Tutorial for Stern-Brocot"
+title: "The Stern-Brocot Tree Explorer"
 date: 2026-12-14T00:00:00Z
 draft: false
 math: true
 ---
 
-In the future I will swap this entry out for a proper post. Today however, I'd like to give a tutorial for my tree explorer. 
+The following is a tutorial for my Stern-Brocot tree explorer. This tool also covers the Calkin-Wilf and many other related trees, and extends them as well.
 
 ## Path
 
@@ -45,7 +45,7 @@ You might wonder what the "prepend" setting does. To this point our movements ha
 
 Notice how we need to prepend two down-right movements of $R$ to undo the $R^{-2}$ movements at the beginning of our path. Click around on this view to get a feel for how movement works yourself, sans dictation.
 
-[If you get lost, click the "Reset" button to jump to the start node.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=rrL&explain=false&prepend=true)
+[If you get lost, click the "↺" button to jump to the start node.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=rrL&explain=false&prepend=true)
 
 ## Matrices
 
@@ -100,7 +100,7 @@ $$
 
 ## Rationals
 
-Each matrix can reduce to a rational, where $a$, $b$, $c$, and $d$ are the labels of variables in our $2$ by $2$ matrix. We'll start with "Explain" enabled to make this connection clear. First we will look at the Stern-Brocot tree, which is where the $L$ and $R$ path notation arose from. 
+Each matrix can reduce to a rational, where $a$, $b$, $c$, and $d$ are the labels of variables in our $2$ by $2$ matrix. We'll start with "ℹ" enabled to make this connection clear. First we will look at the Stern-Brocot tree, which is where the $L$ and $R$ path notation arose from. 
 
 [Start here.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=up&depth=1&path=&explain=true&prepend=false)
 
@@ -136,7 +136,7 @@ $$
 
 Of course, we'd rather see some numbers! The Calkin-Wilf tree can enumerate every rational, and it enumerates the simplest numbers first, as you would hope. Each rational appears only once in the tree when looking downward. You won't find both $\frac{2}{4}$ and $\frac{1}{2}$ because they reduce to the same rational.
 
-[Click "Down" and increase the depth to "3".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=false&prepend=true)
+[Click "Down" and increase the depth to "3".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=3&path=&explain=false&prepend=true)
 
 You'll notice that all numbers along the diagonals differ by a value of $1$. This is a cool property, but the Stern-Brocot tree has an equally interesting property.
 
@@ -144,20 +144,52 @@ You'll notice that all numbers along the diagonals differ by a value of $1$. Thi
 
 Just like the Stern-Brocot tree, all rationals are enumerable - in fact the exact same rationals appear on the screen. But this time, the rationals are ordered from left to right, from smallest to largest. This acts as a sort of lookup table in the event that you wanted to know which rational was bigger than another. But what happens if we allow ourselves to look upward in the tree?
 
-[Click "Append".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=false&prepend=false)
+[Switch "Down" to "Up".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=false&prepend=false)
 
 Aah! What is that! Is that division by zero? Not to mention we see both $\frac{1}{-2}$ and $\frac{-1}{2}$. Why display the same number twice, in different ways too?!
 
 First of all, let's address the division by zero. First, we need to accept that these numbers are projections of the matrix. Each of the cells of our 2 by 2 matrix are separate values, and then we project onto the rationals by summing the top and bottom rows. This projection lets us extend the tree upwards past $\frac{1}{1}$, where as normally we could not. We defer division to the last possible moment when displaying the rationals. Even the act of adding cells together destroys some information once we extend upwards. This means we can reach the same number twice, sometimes with different signage.
 
-[Let's zigzag our way up-left then down-left three times.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=both&depth=3&path=rLrLrL&explain=false&prepend=false)
+[Repeat the following three times: up-left then down-left.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=both&depth=3&path=rLrLrL&explain=false&prepend=false)
 
 Somehow we ended up at $\frac{-1}{-1}$. We are looking at the same tree, but with every sign flipped. And if we do this again, we get all the way back to $\frac{1}{1}$
 
-[Repeat.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=both&depth=3&path=rLrLrLrLrLrL&explain=false&prepend=false)
+[Repeat three more times.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=both&depth=3&path=rLrLrLrLrLrL&explain=false&prepend=false)
 
 Okay, we are back to $\frac{1}{1}$ again. Zigzagging feels pretty special. What happens if we zigzag downward?
 
-[Zigzag down-right then down-left three times.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=both&depth=3&path=rLrLrLrLrLrLRLRLRL&explain=false&prepend=false)
+[Zigzag three times, down-right then down-left.](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=both&depth=3&path=rLrLrLrLrLrLRLRLRL&explain=false&prepend=false)
 
 If you were attentive, you might have caught on that we are moving through pairs of Fibonnaci numbers. And if you were _really_ attentive, you may have noticed that we are getting closer and closer to the golden ratio. In fact, if you zigzag upwards instead of downwards, you would approach the _negative_ golden ratio. It's enough to make your head spin.
+
+## Dyadic rationals
+
+_Under construction._
+
+The dyadic rationals are the same as the rationals, except that we apply the Minkowski question mark function $?$ to the result. The explain view shows exactly this: it is the same as the Stern-Brocot (rational) tree but wrapped by the $?$ function.
+
+[Load the dyadic rational view.](https://montokapro.github.io/stern-brocot-js/?view=dyadic&dir=down&depth=3&path=&explain=true&prepend=false)
+
+So what is the Minkowski question mark function? The function describes a nearly continous and strictly increasing fractal line. The property that is interesting to us is that the ordering on the Stern-Brocot tree is maintained. When looking downward, all of the entries are ordered in increasing order from left to right.
+
+[Click "ℹ" to see the surreal number tree.](https://montokapro.github.io/stern-brocot-js/?view=dyadic&dir=down&depth=3&path=&explain=false&prepend=false)
+
+Surreal numbers are normally notated with sets, but they project to the the dyadic rationals which have the form $\frac{p}{2^{q}}$ The numbers displaying on this tree are of this form. One way of thinking about them is that they all can be expressed as binary fractions.
+
+[Move down-right to "2"](https://montokapro.github.io/stern-brocot-js/?view=dyadic&dir=down&depth=3&path=R&explain=false&prepend=false)
+
+The next property that is interesting to us is that whenever we change direction, we get the average of the previous two nodes.
+
+[Move down-right to "3/2"](https://montokapro.github.io/stern-brocot-js/?view=dyadic&dir=down&depth=3&path=RL&explain=false&prepend=false)
+
+## Continued fractions
+
+_Coming soon._
+
+## Nested continued fractions
+
+_Coming soon._
+
+## Christoffel words
+
+_Coming soon._
