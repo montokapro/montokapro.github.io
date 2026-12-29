@@ -17,7 +17,7 @@ Any node in our tree is reachable by movements in four directions. We will label
 
 Any directions that aren't diagonal from each other are sufficient to form a tree. We've arbitrarily picked $L$ and $R$ as the directions by which we will define our tree, and have labeled them to this effect.
 
-[Change the "both" option to "down", and change the depth to "3". You may open this link instead to jump to this point in the tutorial.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=&explain=false&prepend=false)
+[Change the "↕" option to "↓", and change the depth to "3". You may open this link instead to jump to this point in the tutorial.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=&explain=false&prepend=false)
 
 When we move in a single direction twice, we notate the path using exponents. Two steps right is $R^2$, for example.
 
@@ -25,15 +25,15 @@ When we move in a single direction twice, we notate the path using exponents. Tw
 
 Notice that after moving, you see a trail leading back to the start node. What moves would we need to get back to where we started?
 
-[Click explain.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=RR&explain=true&prepend=false)
+[Click "ℹ".](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=RR&explain=true&prepend=false)
 
 $P$ is the path to our current node. You can see that to get back to where we came from, we will need to append two $R^{-1}$ moves to our current path $P$. An up-left movement $R^{-1}$ is the inverse of a down-right movement $R$. So $R^2R^{-2}$ is the same as never having moved at all.
 
-[Click explain again, then return to the start node by clicking on it or pressing up-left twice.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=&explain=false&prepend=false)
+[Click "ℹ" again, then return to the start node by clicking on it or pressing up-left twice.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=down&depth=3&path=&explain=false&prepend=false)
 
 Moving up-left undoes a down-right movement. But what if we tried to move up _before_ moving down?
 
-[Change the direction from "down" to "both" to see the full tree of possible movements.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=both&depth=3&path=&explain=false&prepend=false)
+[Change the direction from "↓" to "↕" to see the full tree of possible movements.](https://montokapro.github.io/stern-brocot-js/?view=paths&dir=both&depth=3&path=&explain=false&prepend=false)
 
 It's a little overwhelming! We label the other two directions $L^{-1}$ and $R^{-1}$, because they undo left and right movements respectively. You are seeing all combinations of inverse and non-inverse movements displayed on the screen.
 
@@ -80,15 +80,15 @@ $$
 
 Trying to reason how multiplying these four matrices works is rather hard to visualize. If we label values in the center matrix, we can show what happens when we multiply these matrices like $M \cdot L$ or $M \cdot R$, where $M$ is our current matrix.
 
-[Press the explain button to show the effect of matrix multiplication.](https://montokapro.github.io/stern-brocot-js/?view=matrices&dir=both&depth=1&path=&explain=true&prepend=false)
+[Press the "ℹ" button to show the effect of matrix multiplication.](https://montokapro.github.io/stern-brocot-js/?view=matrices&dir=both&depth=1&path=&explain=true&prepend=false)
 
 When multiplying $L$ and $L^{-1}$ we modify the left column of the original matrix. When multiplying $R$ and $R^{-1}$ we modify the right column instead. But what happens if we switch the order of multiplication to look like $L \cdot M$ or $R \cdot M$?
 
-[Press the prepend button to flip the order of matrix multiplication.](https://montokapro.github.io/stern-brocot-js/?view=matrices&dir=both&depth=1&path=&explain=true&prepend=true)
+[Press the "prepend" button to flip the order of matrix multiplication.](https://montokapro.github.io/stern-brocot-js/?view=matrices&dir=both&depth=1&path=&explain=true&prepend=true)
 
 This looks slightly different! Now $L$ and $L^{-1}$ multiplications modify the lower row of the matrix, and $R$ and $R^{-1}$ multiplications modify the upper row of the matrix. Note though that the four matrices $L$, $R$, $L^{-1}$, and $R^{-1}$ _haven't changed_. We are just modifying the order in which we multiply.
 
-[Press explain again and observe the matrices haven't changed.](https://montokapro.github.io/stern-brocot-js/?view=matrices&dir=both&depth=1&path=&explain=false&prepend=true)
+[Press "ℹ" again and observe the matrices haven't changed.](https://montokapro.github.io/stern-brocot-js/?view=matrices&dir=both&depth=1&path=&explain=false&prepend=true)
 
 By continually multiplying these four matrices in different orders we can reach additional matrices. We can reach any integer matrix with determinant $1$ this way. Because there are infinitely many, we can't display them all on the screen at once!
 
@@ -126,7 +126,7 @@ $$
 
 The Calkin-Wilf tree is much simpler in its representation. Instead of defining the center by its neighbors, we define the neighbors as a function of the center node. This is even easier to see when looking downward.
 
-[Click "Down".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=true&prepend=true)
+[Click "↓".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=true&prepend=true)
 
 Starting from a pair of integers $\frac{p}{q}$, its two downward children are:
 
@@ -136,7 +136,7 @@ $$
 
 Of course, we'd rather see some numbers! The Calkin-Wilf tree can enumerate every rational, and it enumerates the simplest numbers first, as you would hope. Each rational appears only once in the tree when looking downward. You won't find both $\frac{2}{4}$ and $\frac{1}{2}$ because they reduce to the same rational.
 
-[Click "Down" and increase the depth to "3".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=3&path=&explain=false&prepend=true)
+[Click "↓" and increase the depth to "3".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=3&path=&explain=false&prepend=true)
 
 You'll notice that all numbers along the diagonals differ by a value of $1$. This is a cool property, but the Stern-Brocot tree has an equally interesting property.
 
@@ -144,7 +144,7 @@ You'll notice that all numbers along the diagonals differ by a value of $1$. Thi
 
 Just like the Stern-Brocot tree, all rationals are enumerable - in fact the exact same rationals appear on the screen. But this time, the rationals are ordered from left to right, from smallest to largest. This acts as a sort of lookup table in the event that you wanted to know which rational was bigger than another. But what happens if we allow ourselves to look upward in the tree?
 
-[Switch "Down" to "Up".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=false&prepend=false)
+[Switch "↓" to "↑".](https://montokapro.github.io/stern-brocot-js/?view=rationals&dir=down&depth=1&path=&explain=false&prepend=false)
 
 Aah! What is that! Is that division by zero? Not to mention we see both $\frac{1}{-2}$ and $\frac{-1}{2}$. Why display the same number twice, in different ways too?!
 
