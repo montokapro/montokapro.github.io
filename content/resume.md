@@ -19,7 +19,7 @@ Developer and architect for a high-throughput and high-availability platform, ut
 - Facilitated complex ECRM segmentation and automation features via set logic
 - Rewrote Rails batch loading to be 5x faster and support composite indexes
 - Reduced rule-based processing memory by 50% and p95 latency from 1s to 50ms
-- Raised our largest customer's NPS by redesigning our subscriber status subsystem
+- Replaced third-party integration layer, cutting licensing fees and enabling testing 
 - Partnered with C-suite and VP leadership on technical roadmaps, COGS-aligned pricing models, and integration during company acquisition
 
 ### ARMS Business Solutions Limited - Madison, WI _(9 months)_
